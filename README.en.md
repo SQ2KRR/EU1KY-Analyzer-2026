@@ -37,6 +37,13 @@ A new interface and extra measurements for analyzers based on the STM32F746G-DIS
 2. Connect the STM32F746G-DISCO board over USB and copy the file to its drive.
 3. After start-up, check the calibration status before taking precise measurements.
 
+## First steps
+
+1. Run the OSL calibration at the end of the test cable: OPEN, SHORT and LOAD.
+2. Connect the antenna, choose a band and run the SWR graph.
+3. To measure a cable, choose **Analysis → TDR**. For a cable of known length, set and save its Vf.
+4. For S21, first run the THRU calibration, then calibrate with a 30 dB attenuator.
+
 ## Before you use it
 
 - **Transmitter power must never reach the analyzer input.** Disconnect the transmitter from the antenna before measuring.

@@ -37,6 +37,13 @@ Nowy interfejs i dodatkowe pomiary dla analizatora na płytce STM32F746G-DISCO. 
 2. Podłącz płytkę STM32F746G-DISCO przez USB i skopiuj plik na jej dysk.
 3. Po uruchomieniu sprawdź stan kalibracji przed dokładnymi pomiarami.
 
+## Pierwsze kroki
+
+1. Wykonaj kalibrację OSL na końcu przewodu pomiarowego: OPEN, SHORT i LOAD.
+2. Podłącz antenę, wybierz pasmo i uruchom wykres SWR.
+3. Aby zmierzyć kabel, wybierz **Analiza → TDR**. Dla kabla o znanej długości ustaw Vf i zapisz go.
+4. Do pomiaru S21 wykonaj najpierw kalibrację THRU, a potem kalibrację z tłumikiem 30 dB.
+
 ## Zanim użyjesz
 
 - **Na wejściu analizatora nie może być mocy nadajnika.** Przed pomiarem odłącz nadajnik od anteny.
